@@ -1,0 +1,92 @@
+.center-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 20px   ;
+}
+
+.box {
+    width: 200px;
+    height: 200px;
+    background-color: #ffffff;
+    border: 1px solid #e0e7ef; /* lighter border */
+    border-radius: 10px;
+    box-shadow: 0 4px 16px 0 rgba(80, 120, 200, 0.08);
+}
+
+.hover-effect:hover {
+    border-color: #5e81ff; /* vibrant blue */
+    cursor: pointer;
+    transform: scale(1.04);
+    transition: box-shadow 0.2s, border-color 0.2s, transform 0.1s;
+    box-shadow: 0 6px 24px 0 rgba(94, 129, 255, 0.15);
+}
+
+.header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+    height: 60px;
+    border-bottom: 2px solid #bfc9d1; /* soft blue-gray */
+}
+
+.nav-element {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 22px;
+    width: 50px;
+    border: solid 1px #bfc9d1;
+    border-radius: 6px;
+    background: #f0f4fa;
+    color: #3a4a5d;
+    font-weight: 500;
+    transition: background 0.2s, color 0.2s;
+}
+
+.nav-element:hover {
+    background: #5e81ff;
+    color: #fff;
+}
+
+
+.input-field-2 {
+    width: 600px;
+    display: flex;
+    align-items: center;
+    height: 40px;
+    border-radius: 6px;
+    padding: 8px 12px;
+    font-size: 14px;
+    color: #2e3a4a;
+    background-color: #ffffff;
+    border: 1px solid #e0e7ef;
+    transition: box-shadow 0.2s, border-color 0.2s;
+}
+
+.item-hover-2:hover {
+    background-color: #e2e2e2;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.input-field-2:focus, .input-field-2:focus-visible, .input-field-2:focus-within {
+    border-color: #5e81ff !important;
+    outline: none;
+}
+
+.input-field-2.border-active {
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  border-color: #5e81ff;
+  border-bottom: none;
+}
+
+.users-box-2 {
+    border: 1px solid #5e81ff;
+    border-bottom-left-radius: 6px;
+    border-bottom-right-radius: 6px;
+    background-color:white; padding: 7px;
+}
